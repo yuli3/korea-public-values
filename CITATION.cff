@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "한국 공공 값 장부 (Korea Public Values)"
+authors:
+  - name: "Oiyo Tech"
+repository-code: "https://github.com/yuli3/korea-public-values"
+url: "https://tools.oiyo.net/ko/kr-values-ledger/"
+license: CC-BY-4.0
+version: 0.1.0
+date-released: 2026-12-23

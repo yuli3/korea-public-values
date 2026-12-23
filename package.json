@@ -1,0 +1,16 @@
+{
+  "name": "korea-public-values",
+  "version": "0.1.0",
+  "description": "Korea's official reference values (minimum wage, social insurance rates, tax brackets, VAT) with legal basis, source link and check date.",
+  "type": "module",
+  "main": "index.mjs",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.mjs" }, "./data/*": "./data/*" },
+  "files": ["index.mjs", "index.d.ts", "data/", "schema/", "LICENSE", "LICENSE-DATA.md"],
+  "engines": { "node": ">=18.20" },
+  "scripts": { "check": "node scripts/check.mjs", "test": "node scripts/check.mjs && node scripts/table.mjs --check && node test.mjs" },
+  "keywords": ["korea", "minimum-wage", "tax", "social-insurance", "open-data", "mcp", "reference-values"],
+  "license": "MIT AND CC-BY-4.0",
+  "repository": { "type": "git", "url": "https://github.com/yuli3/korea-public-values" },
+  "homepage": "https://tools.oiyo.net/ko/kr-values-ledger/"
+}
