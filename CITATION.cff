@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this data, please cite it as below."
-title: "한국 공공 값 장부 (Korea Public Values)"
+title: "한국 법정 요율·금액표 (Korea Public Values)"
 authors:
   - name: "Oiyo Tech"
 repository-code: "https://github.com/yuli3/korea-public-values"

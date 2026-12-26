@@ -1,4 +1,4 @@
-# 한국 공공 값 장부 · Korea Public Values
+# 한국 법정 요율·금액표 · Korea Public Values
 
 **AI와 사람이 매년 틀리는 "올해 값"을, 근거 원문과 함께.**
 최저임금·4대보험 요율·소득세 구간·상속증여 공제·부가세 공제율을 값마다 **근거 법령·고시, 공식 원문 주소, 확인한 날**과 함께 담은 공개 데이터예요.
@@ -7,7 +7,7 @@
 
 ```mermaid
 flowchart LR
-  A[공식 원문<br/>법령·고시·발표] -->|읽은 값만| B[(값 장부<br/>data/kr-values.json)]
+  A[공식 원문<br/>법령·고시·발표] -->|읽은 값만| B[(요율·금액표<br/>data/kr-values.json)]
   B --> C[계산기<br/>tools.oiyo.net]
   B --> D[MCP·API<br/>AI 비서가 호출]
   B --> E[이 저장소<br/>JSON·CSV·JS]
@@ -15,7 +15,7 @@ flowchart LR
 ```
 
 ## 왜 필요한가
-| 문제 | 이 장부 |
+| 문제 | 이 표 |
 |---|---|
 | 범용 AI가 작년 최저임금·요율로 답해요 | 값마다 적용 기간(`from`~`to`)이 있어 날짜로 골라요 |
 | "근거가 뭐냐"에 답을 못 해요 | 값마다 근거(`basis`)와 공식 원문(`url`), 확인한 날(`checked`) |
@@ -33,7 +33,7 @@ on("2027-03-01", { status: ["in-force", "enacted"] }); // 그날 적용되는 �
 cite("min-wage-2026"); // "최저임금 (시간급): 10,320원 (고용노동부고시 제2025-47호 …, https://…; checked 2026-10-17)"
 ```
 
-**AI 비서(MCP):** Claude·ChatGPT·Cursor 등에 원격 MCP `https://api-oiyo.861106.workers.dev/mcp/korea` 를 연결하고 `get_kr_reference_values` 를 부르면 같은 장부를 받아요. REST는 `POST https://api.oiyo.net/v1/reference/kr/values`.
+**AI 비서(MCP):** Claude·ChatGPT·Cursor 등에 원격 MCP `https://api-oiyo.861106.workers.dev/mcp/korea` 를 연결하고 `get_kr_reference_values` 를 부르면 같은 표를 받아요. REST는 `POST https://api.oiyo.net/v1/reference/kr/values`.
 
 ## 값 목록
 <!-- TABLE:START -->
@@ -87,5 +87,5 @@ cite("min-wage-2026"); // "최저임금 (시간급): 10,320원 (고용노동부�
 
 ## 라이선스와 인용
 - 코드: [MIT](LICENSE) · 데이터: [CC BY 4.0](LICENSE-DATA.md) (상업 이용 가능, 출처 표기 필수)
-- 출처 표기: `한국 공공 값 장부 (Korea Public Values) — Oiyo Tech, https://github.com/yuli3/korea-public-values, CC BY 4.0`
+- 출처 표기: `한국 법정 요율·금액표 (Korea Public Values) — Oiyo Tech, https://github.com/yuli3/korea-public-values, CC BY 4.0`
 - 법령 정보이며 세무·노무·법률 자문이 아니에요. 쓰기 전에 각 줄의 공식 원문을 확인하세요.
