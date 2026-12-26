@@ -1,4 +1,4 @@
-# Korea Public Values · 한국 공공 값 장부
+# Korea Public Values · 한국 법정 요율·금액표
 
 **The "this year's number" that AI and people keep getting wrong, with the official source.**
 Korea's minimum wage, social insurance rates, income tax brackets, inheritance/gift deductions and VAT credit rates. Every value carries its **statute or notice, official source link and the date it was checked**.
@@ -23,5 +23,5 @@ Only values whose official text was read. Unknown start dates are never invented
 
 ## License and citation
 Code [MIT](LICENSE). Data [CC BY 4.0](LICENSE-DATA.md): commercial use allowed, credit required:
-`한국 공공 값 장부 (Korea Public Values) — Oiyo Tech, https://github.com/yuli3/korea-public-values, CC BY 4.0`.
+`한국 법정 요율·금액표 (Korea Public Values) — Oiyo Tech, https://github.com/yuli3/korea-public-values, CC BY 4.0`.
 Legal information, not tax, labor or legal advice.
